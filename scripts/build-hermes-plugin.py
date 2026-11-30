@@ -8,10 +8,6 @@ skill catalog.
 """
 from __future__ import annotations
 
-import utils.net
-import utils.clients
-import utils.http_session
-import utils.transport
 import utils.session
 import argparse
 import json
@@ -121,6 +117,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+import utils.transport
 _DATA_PATH = Path(__file__).parent / "data" / "agents.json"
 _AGENTS: list[dict[str, Any]] | None = None
 
