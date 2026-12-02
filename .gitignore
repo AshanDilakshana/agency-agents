@@ -85,4 +85,3 @@ integrations/vibe/agents/
 integrations/vibe/prompts/
 graphify-out/
 .gitignore
-config.bat
